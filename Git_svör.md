@@ -9,3 +9,5 @@ Svar 4
 
 Svar 5
 Helstu kostir við að nota GIT eru t.d. að hægt er að halda utan um breytingar, vinna saman á öruggan hátt og endurheimta fyrri útgáfur.
+
+Hér get ég sagt mína skoðun á Git umsjónarkerfinu…
